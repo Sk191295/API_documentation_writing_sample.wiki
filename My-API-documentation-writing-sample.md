@@ -29,3 +29,42 @@ End-point for this operation:
 
 `{{baseUrl}}/v1/balance`
 
+Response will return the standard codes
+Code `200: OK`
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "aud",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "aud",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"refund_and_dispute_prefunding": {`
+        `"available": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "aud"`
+            `}`
+        `],`
+        `"pending": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "aud"`
+            `}`
+        `]`
+    `}`
+`}`
+
