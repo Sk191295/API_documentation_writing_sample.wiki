@@ -31,6 +31,7 @@ End-point for this operation:
 
 Response will return the standard codes
 Code `200: OK`
+
 `{`
     `"object": "balance",`
     `"available": [`
